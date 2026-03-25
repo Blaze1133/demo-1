@@ -1,0 +1,20 @@
+{
+  "name": "techhardware-landing-page",
+  "version": "1.0.0",
+  "description": "Modern hardware business landing page with AI chatbot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "hardware",
+    "landing-page",
+    "chatbot",
+    "groq"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  }
+}
